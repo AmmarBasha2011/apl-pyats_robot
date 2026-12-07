@@ -1,0 +1,20 @@
+{
+  "name": "pyats_robot",
+  "package": "pyats.robot",
+  "version": "1.0.0",
+  "title": "مكتبة pyats_robot — مكتبة pyats للغة APL للغة APL",
+  "description": "مكتبة pyats للغة APL. كلمات عربية للغة APL تلف حزمة pyats.",
+  "entry": "pyats_robot_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pyats.robot"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pyats_robot"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pyats_robot"
+}
